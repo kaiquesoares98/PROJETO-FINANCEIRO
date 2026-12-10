@@ -1,0 +1,6 @@
+{
+  "name": "WEALTH — Gestão Patrimonial com Inteligência Artificial",
+  "description": "Plataforma boutique de Wealth Management com Inteligência Artificial para centralizar patrimônio, investimentos, controle financeiro e planejamento de longo prazo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
